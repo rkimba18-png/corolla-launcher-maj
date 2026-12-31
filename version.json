@@ -1,15 +1,15 @@
 {
- "code": 8,
- "name": "0.2.8",
- "notes": "Mode Sport, carnet (km, vidange, carburant), fichiers audio, Spotify, signalements, journal, carte du Bénin incluse",
+ "code": 10,
+ "name": "0.2.10",
+ "notes": "La voiture tourne avec le gyroscope, trajet tracé sur la carte même hors ligne, historique des trajets",
  "tablette": {
-  "file": "corolla-tablette-0.2.8.apk",
-  "sha256": "e03525c0e2dacaa7362b02ca7dec548e4cc47c52f3ffdcebc020d73f4e37240e",
-  "size": 6472417
+  "file": "corolla-tablette-0.2.10.apk",
+  "sha256": "58087141574309fa64e167a4783abc525061b76a0dbb558540c6c0ff533b73fd",
+  "size": 6479265
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.8.apk",
-  "sha256": "97da60adefdf526daba80543ebf492e5945ce6fa4f111fba87a8896a33f0f0e1",
-  "size": 6471573
+  "file": "corolla-telephone-0.2.10.apk",
+  "sha256": "25b46235720d45d42033d7cf29adf8b34fc63cca7c69f248333631fb9848bda9",
+  "size": 6478437
  }
 }

@@ -1,8 +1,8 @@
 # Launcher Corolla, mises à jour
 
-Fichiers d’installation lus par l’application. Version actuelle : 0.2.8.
+Fichiers d’installation lus par l’application. Version actuelle : 0.2.10.
 
-- Tablette : `corolla-tablette-0.2.8.apk`
-- Téléphone : `corolla-telephone-0.2.8.apk`
+- Tablette : `corolla-tablette-0.2.10.apk`
+- Téléphone : `corolla-telephone-0.2.10.apk`
 
 Modèle 3D : « 2014 Toyota Corolla E180 EU (with interior) » par Armored Wave, CC BY 4.0, modifié. Carte : © OpenStreetMap, OpenMapTiles, OpenFreeMap.
