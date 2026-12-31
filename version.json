@@ -1,15 +1,15 @@
 {
- "code": 5,
- "name": "0.2.5",
- "notes": "Navigation, route en 3D, onglet Moteur, carte hors ligne, mise à jour",
+ "code": 6,
+ "name": "0.2.6",
+ "notes": "Recherche de lieux renforcée",
  "tablette": {
-  "file": "corolla-tablette-0.2.5.apk",
-  "sha256": "00419197ca5a7495b681b57e89a898033955f34a7197c59b8da62d6a33a63b48",
-  "size": 3006771
+  "file": "corolla-tablette-0.2.6.apk",
+  "sha256": "df6d018778ce41050bc7a00f796e821a3763f9d7be43446e5dc7d5e561feb96d",
+  "size": 3008079
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.5.apk",
-  "sha256": "e3a3f5233f1dc8dd9efa82156857eb6d76aa83d4445fa82974e449b4ec2f7d2c",
-  "size": 3005831
+  "file": "corolla-telephone-0.2.6.apk",
+  "sha256": "d34c01654c52ff9a05feb164e67a38b4387db384004f950c8bb5509e3fa5f13a",
+  "size": 3007119
  }
 }
