@@ -1,15 +1,15 @@
 {
- "code": 10,
- "name": "0.2.10",
- "notes": "La voiture tourne avec le gyroscope, trajet tracé sur la carte même hors ligne, historique des trajets",
+ "code": 11,
+ "name": "0.2.11",
+ "notes": "Trafic en direct Waze dans l'appli, qualité de réception GPS",
  "tablette": {
-  "file": "corolla-tablette-0.2.10.apk",
-  "sha256": "58087141574309fa64e167a4783abc525061b76a0dbb558540c6c0ff533b73fd",
-  "size": 6479265
+  "file": "corolla-tablette-0.2.11.apk",
+  "sha256": "e9d8cbfeda24f65c6d10af320f2300bb294f46561e0efd568c5739c9eaa9fc86",
+  "size": 6480349
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.10.apk",
-  "sha256": "25b46235720d45d42033d7cf29adf8b34fc63cca7c69f248333631fb9848bda9",
-  "size": 6478437
+  "file": "corolla-telephone-0.2.11.apk",
+  "sha256": "c1461afc48b6b0ad6a59ce6e65d338265f355e4e9d0360432e29feb78da621cb",
+  "size": 6479465
  }
 }
