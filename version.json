@@ -1,15 +1,15 @@
 {
- "code": 6,
- "name": "0.2.6",
- "notes": "Recherche de lieux renforcée",
+ "code": 8,
+ "name": "0.2.8",
+ "notes": "Mode Sport, carnet (km, vidange, carburant), fichiers audio, Spotify, signalements, journal, carte du Bénin incluse",
  "tablette": {
-  "file": "corolla-tablette-0.2.6.apk",
-  "sha256": "df6d018778ce41050bc7a00f796e821a3763f9d7be43446e5dc7d5e561feb96d",
-  "size": 3008079
+  "file": "corolla-tablette-0.2.8.apk",
+  "sha256": "e03525c0e2dacaa7362b02ca7dec548e4cc47c52f3ffdcebc020d73f4e37240e",
+  "size": 6472417
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.6.apk",
-  "sha256": "d34c01654c52ff9a05feb164e67a38b4387db384004f950c8bb5509e3fa5f13a",
-  "size": 3007119
+  "file": "corolla-telephone-0.2.8.apk",
+  "sha256": "97da60adefdf526daba80543ebf492e5945ce6fa4f111fba87a8896a33f0f0e1",
+  "size": 6471573
  }
 }
