@@ -1,15 +1,15 @@
 {
- "code": 31,
- "name": "0.2.31",
- "notes": "Google Maps et Waze s'ouvrent sur la destination saisie, même pendant une simulation. Waze s'ouvre à côté du launcher.",
+ "code": 38,
+ "name": "0.2.38",
+ "notes": "Version autoradio : interface compatible avec les écrans sous Android 10, page Mise en service dans les Réglages, écran de secours, barres système masquées après le démarrage.",
  "tablette": {
-  "file": "corolla-tablette-0.2.31.apk",
-  "sha256": "8da4449499e293302a70cb52f51b73c034796aa0508dec3449879d8f329ab18f",
-  "size": 14362404
+  "file": "corolla-tablette-0.2.38.apk",
+  "sha256": "3e8ff38a5640a417cc7012deb80db7cb2b6728e2e24f08e9cace7e0ee47e0fb0",
+  "size": 14485812
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.31.apk",
-  "sha256": "a7142dabcdb0d71db94360b9e5cc25f5e92ab48e5fff9348f7fb8054ae0a823a",
-  "size": 14362136
+  "file": "corolla-telephone-0.2.38.apk",
+  "sha256": "7e18319737a896609f61ca851dd18241394d1bf6843a5146b57f46f381fad2d8",
+  "size": 14485532
  }
 }
