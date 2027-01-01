@@ -1,15 +1,15 @@
 {
- "code": 24,
- "name": "0.2.24",
- "notes": "Accueil 3D au démarrage, présentation du mode sport, lumière au rythme de la musique, voiture seule en stationnement, vue aérienne, Google Maps à côté, téléphone, alertes par-dessus l'écran",
+ "code": 28,
+ "name": "0.2.28",
+ "notes": "Position corrigée à pied et à basse vitesse. Google Maps reprend la destination. Launcher par défaut dans les réglages. Saisie plus lisible clavier ouvert. Titres des lecteurs. Fonctions MX+ prêtes, en veille.",
  "tablette": {
-  "file": "corolla-tablette-0.2.24.apk",
-  "sha256": "903092adb2ea84fb4de33ffeac8f69b78aa57153866abbac78952576076a928a",
-  "size": 14347752
+  "file": "corolla-tablette-0.2.28.apk",
+  "sha256": "2c48f4ec26f25b93905f1c8d21016aa7c12b82011ad983b2676ba6a055b30852",
+  "size": 14360460
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.24.apk",
-  "sha256": "62a29edcddb79ce01af887aabb56521eeb4450198cef752554230cc76f72a713",
-  "size": 14346884
+  "file": "corolla-telephone-0.2.28.apk",
+  "sha256": "52118c0c329fc821aedf1df4d8ac58bdd9acda1ee8df320749f35eabf989647f",
+  "size": 14360200
  }
 }
