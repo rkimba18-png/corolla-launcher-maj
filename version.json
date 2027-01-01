@@ -1,15 +1,15 @@
 {
- "code": 28,
- "name": "0.2.28",
- "notes": "Position corrigée à pied et à basse vitesse. Google Maps reprend la destination. Launcher par défaut dans les réglages. Saisie plus lisible clavier ouvert. Titres des lecteurs. Fonctions MX+ prêtes, en veille.",
+ "code": 30,
+ "name": "0.2.30",
+ "notes": "Décor épuré par défaut, de jour, de nuit et en sport. Hauteur de vue automatique, basse ou haute. Décor réaliste en option dans Réglages, Vue de la voiture.",
  "tablette": {
-  "file": "corolla-tablette-0.2.28.apk",
-  "sha256": "2c48f4ec26f25b93905f1c8d21016aa7c12b82011ad983b2676ba6a055b30852",
-  "size": 14360460
+  "file": "corolla-tablette-0.2.30.apk",
+  "sha256": "f9233a1b186b0b95b69d2e74479f8a9c2808ee14485921e3782c7daf48b40c2f",
+  "size": 14362216
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.28.apk",
-  "sha256": "52118c0c329fc821aedf1df4d8ac58bdd9acda1ee8df320749f35eabf989647f",
-  "size": 14360200
+  "file": "corolla-telephone-0.2.30.apk",
+  "sha256": "2eacbadfbfa0d02212b84095c16ad595bc9ef96a1067772f3b8d904052cfc239",
+  "size": 14361952
  }
 }
