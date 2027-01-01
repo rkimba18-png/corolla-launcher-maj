@@ -1,15 +1,15 @@
 {
- "code": 43,
- "name": "0.2.43",
- "notes": "Affichage plus fluide : qualité ajustée automatiquement selon l'appareil, habitacle masqué en roulant, rue prête dès la fin de l'accueil. Réglages, Affichage : graphismes automatiques, complets ou réduits. Appels du téléphone relié sur un autoradio équipé d'une carte SIM.",
+ "code": 44,
+ "name": "0.2.44",
+ "notes": "Affichage plus fluide : qualité ajustée automatiquement selon l'appareil, habitacle masqué en roulant. Appels entre le téléphone et l'autoradio : reconnexion automatique en moins d'une minute après une coupure, autoradio avec carte SIM pris en charge.",
  "tablette": {
-  "file": "corolla-tablette-0.2.43.apk",
-  "sha256": "ede147e323b66568e46da343239cff58226b21db29914e4c83930368644587ad",
-  "size": 14489460
+  "file": "corolla-tablette-0.2.44.apk",
+  "sha256": "1a88a325b1e5aa62b6488341b3dd66717e3f7dd2bbf903e29a49cd93c373c186",
+  "size": 14489904
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.43.apk",
-  "sha256": "d77019aad57296b59d173e29f1c6b9f1e334a2784652ff287d6fd05f2bbe980c",
-  "size": 14489184
+  "file": "corolla-telephone-0.2.44.apk",
+  "sha256": "10fc565311b51266ec13a4771d2164458fbaa879a8353cc955b4120ce4ffabcd",
+  "size": 14489636
  }
 }
