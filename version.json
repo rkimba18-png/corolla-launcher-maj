@@ -1,15 +1,15 @@
 {
- "code": 16,
- "name": "0.2.16",
- "notes": "Vraies rues et vrais bâtiments du Bénin en 3D. Plein écran voiture, carte, musique et moteur. Vue satellite avec clé. Chrono 0-100, caméra de recul, alerte vocale de surchauffe. Trafic Google Maps et Waze depuis l’itinéraire.",
+ "code": 24,
+ "name": "0.2.24",
+ "notes": "Accueil 3D au démarrage, présentation du mode sport, lumière au rythme de la musique, voiture seule en stationnement, vue aérienne, Google Maps à côté, téléphone, alertes par-dessus l'écran",
  "tablette": {
-  "file": "corolla-tablette-0.2.16.apk",
-  "sha256": "c0c1c68b4fff415355f011414700d8a7ccafef08c44fd214f9e2ae38648066ec",
-  "size": 14303940
+  "file": "corolla-tablette-0.2.24.apk",
+  "sha256": "903092adb2ea84fb4de33ffeac8f69b78aa57153866abbac78952576076a928a",
+  "size": 14347752
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.16.apk",
-  "sha256": "cc4618ac31a19983f45ed99f1b1893c284c1c6527b81f7fef9d1f7c946d45577",
-  "size": 14303200
+  "file": "corolla-telephone-0.2.24.apk",
+  "sha256": "62a29edcddb79ce01af887aabb56521eeb4450198cef752554230cc76f72a713",
+  "size": 14346884
  }
 }
