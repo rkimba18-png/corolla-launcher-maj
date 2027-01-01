@@ -1,15 +1,15 @@
 {
- "code": 40,
- "name": "0.2.40",
- "notes": "Version autoradio : interface compatible avec les écrans sous Android 10, page Mise en service dans les Réglages, écran de secours, barres système masquées après le démarrage, une seule copie du launcher à la fois.",
+ "code": 43,
+ "name": "0.2.43",
+ "notes": "Affichage plus fluide : qualité ajustée automatiquement selon l'appareil, habitacle masqué en roulant, rue prête dès la fin de l'accueil. Réglages, Affichage : graphismes automatiques, complets ou réduits. Appels du téléphone relié sur un autoradio équipé d'une carte SIM.",
  "tablette": {
-  "file": "corolla-tablette-0.2.40.apk",
-  "sha256": "e93baaeb861c125a44e823ad98f151bf1658cb727913ddcc2a1687d4aabe35f3",
-  "size": 14485876
+  "file": "corolla-tablette-0.2.43.apk",
+  "sha256": "ede147e323b66568e46da343239cff58226b21db29914e4c83930368644587ad",
+  "size": 14489460
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.40.apk",
-  "sha256": "deebd500bd77c7640c2f82e00339c1f68a968a484515cb5050708562ec8c6da9",
-  "size": 14485588
+  "file": "corolla-telephone-0.2.43.apk",
+  "sha256": "d77019aad57296b59d173e29f1c6b9f1e334a2784652ff287d6fd05f2bbe980c",
+  "size": 14489184
  }
 }
