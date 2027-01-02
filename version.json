@@ -1,15 +1,15 @@
 {
- "code": 51,
- "name": "0.2.51",
- "notes": "La voiture suit mieux la route : position calculée à l’instant exact du GPS, capteur de rotation contrôlé. Décor relevé complet pour le Grand Cotonou : lampadaires, passages piétons, feux, clôtures, haies, pelouses, ponts. Zones et secteurs actualisés d’eux-mêmes.",
+ "code": 52,
+ "name": "0.2.52",
+ "notes": "Cotonou – Parakou au détail complet. Vrai relief : pentes et collines. Voie ferrée, cours d’eau, stations-service, péages, aéroport, cuves. Plus d’enseignes en ville. Trottoirs seulement le long des rues bâties.",
  "tablette": {
-  "file": "corolla-tablette-0.2.51.apk",
-  "sha256": "82cf8fdb173992d37102ba7632481f3553e93c656c426176d1c329b8e2699a81",
-  "size": 15053724
+  "file": "corolla-tablette-0.2.52.apk",
+  "sha256": "e7dfe244983f4c77b6f0a431d7adbc32f4460052fd299d064ae65f7557789af1",
+  "size": 19175602
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.51.apk",
-  "sha256": "d704fd337721600e4e05d376280add27766bef43008a91721e46f0150ac2c40d",
-  "size": 15053484
+  "file": "corolla-telephone-0.2.52.apk",
+  "sha256": "4cb61fe14ac0dd8bde9213fd48aeb635f97e041d5a252637bf2405c385e21fb6",
+  "size": 19175362
  }
 }
