@@ -1,15 +1,15 @@
 {
- "code": 52,
- "name": "0.2.52",
- "notes": "Cotonou – Parakou au détail complet. Vrai relief : pentes et collines. Voie ferrée, cours d’eau, stations-service, péages, aéroport, cuves. Plus d’enseignes en ville. Trottoirs seulement le long des rues bâties.",
+ "code": 54,
+ "name": "0.2.54",
+ "notes": "Réglages, Décor 3D du Bénin : à jour ou non, zone actuelle, progression, actualisation à la demande. Nouvel essai automatique après un échec.",
  "tablette": {
-  "file": "corolla-tablette-0.2.52.apk",
-  "sha256": "e7dfe244983f4c77b6f0a431d7adbc32f4460052fd299d064ae65f7557789af1",
-  "size": 19175602
+  "file": "corolla-tablette-0.2.54.apk",
+  "sha256": "a8caefc902472119754ff8064b7933fe51127f36d7bd7629f8bcd4d03caab41f",
+  "size": 19178242
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.52.apk",
-  "sha256": "4cb61fe14ac0dd8bde9213fd48aeb635f97e041d5a252637bf2405c385e21fb6",
-  "size": 19175362
+  "file": "corolla-telephone-0.2.54.apk",
+  "sha256": "f33d34a350d6f4feb56fd477457bdaa689874a2f4c0fb29136a42665cb2769e4",
+  "size": 19177986
  }
 }
