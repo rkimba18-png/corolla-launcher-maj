@@ -1,15 +1,15 @@
 {
- "code": 47,
- "name": "0.2.47",
- "notes": "Nouvelle animation de démarrage : tunnel de lumière, sol poli, feux détaillés, trois plans de caméra et raccord avec l'écran d'accueil. Entrée en mode sport refaite au même niveau. Carrosserie affinée.",
+ "code": 51,
+ "name": "0.2.51",
+ "notes": "La voiture suit mieux la route : position calculée à l’instant exact du GPS, capteur de rotation contrôlé. Décor relevé complet pour le Grand Cotonou : lampadaires, passages piétons, feux, clôtures, haies, pelouses, ponts. Zones et secteurs actualisés d’eux-mêmes.",
  "tablette": {
-  "file": "corolla-tablette-0.2.47.apk",
-  "sha256": "8ae17e25a0387cf6f39d7697b380c6c1c40e359f8937949294c1b02992880de7",
-  "size": 14926428
+  "file": "corolla-tablette-0.2.51.apk",
+  "sha256": "82cf8fdb173992d37102ba7632481f3553e93c656c426176d1c329b8e2699a81",
+  "size": 15053724
  },
  "telephone": {
-  "file": "corolla-telephone-0.2.47.apk",
-  "sha256": "334334ba995573651e0e0d15f1bc200ad53a59322bc2741d885fe5f431da9de3",
-  "size": 14926160
+  "file": "corolla-telephone-0.2.51.apk",
+  "sha256": "d704fd337721600e4e05d376280add27766bef43008a91721e46f0150ac2c40d",
+  "size": 15053484
  }
 }
